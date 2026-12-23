@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://walink.codiume.com/sitemap.xml
+Sitemap: https://walinky.pages.dev/sitemap.xml

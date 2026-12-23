@@ -1,8 +1,8 @@
-# WhatsApp Link Generator
+# Walinky: WhatsApp Link Generator
 
 > Create a WhatsApp click-to-chat (wa.me) link with an optional pre-filled message. The tool needs no signup or tracking, and it runs in the browser.
 
-Site: https://walink.codiume.com/
+Site: https://walinky.pages.dev/
 
 ## What it does
 
